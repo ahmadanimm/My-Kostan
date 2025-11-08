@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Kostan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+    <section
+      class="relative h-screen bg-cover bg-center flex items-center"
+      style="background-image: url('gambar/Kost.jpg');"
+      id="hero"
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <div class="absolute top-10 left-20 z-10 flex items-center space-x-3">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/69/69524.png"
+          class="w-12 filter brightness-0 invert sepia saturate-100 hue-rotate-90"
+          alt="Home Icon"
+        />
+      </div>
+
+      <div class="relative text-white pl-20 max-w-2xl z-10 mt-20">
+        <h1 class="text-7xl font-bold leading-tight">My Kostan</h1>
+        <p class="text-2xl mt-4">
+          Kelola Kos Lebih Mudah dan Rapi<br />dengan Satu Aplikasi
+        </p>
+        <a
+          href="#demo"
+          class="mt-6 inline-block bg-green-600 hover:bg-green-700 transition text-white font-semibold py-3 px-8 rounded-full"
+        >
+          LIHAT DEMO
+        </a>
+      </div>
+    </section>
+
+    <section
+      class="w-full bg-white py-28 px-20 flex flex-col md:flex-row items-center gap-16"
+      id="demo"
+    >
+      <div class="md:w-1/2">
+        <img
+          src="gambar/Dashboard.png"
+          class="rounded-lg shadow-lg w-full"
+          alt="Kos Image"
+        />
+      </div>
+
+      <div class="md:w-1/2">
+        <h2 class="text-4xl font-bold mb-6">Kenapa Butuh Aplikasi Ini?</h2>
+        <p class="text-gray-700 text-lg mb-6">
+          Aplikasi ini membantu pemilik kos mencatat kamar, penghuni, dan
+          pembayaran secara otomatis dan teratur dalam satu tempat. Data
+          tersimpan aman, mudah dipantau, dan tidak perlu takut catatan hilang
+          lagi.
+        </p>
+        <a
+          href="#fitur"
+          class="inline-block bg-green-600 hover:bg-green-700 transition text-white font-semibold py-3 px-8 rounded-full"
+        >
+          LIHAT FITUR
+        </a>
+      </div>
+    </section>
+
+    <section class="w-full bg-gray-100 py-20 px-10 text-gray text-center" id="fitur">
+      <h2 class="text-4xl font-bold mb-12">Fitur Unggulan My Kostan</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+        <div class="bg-green-700 text-gray-100 rounded-2xl shadow-lg">
+          <div class="p-5">
+            <img
+              src="gambar/Manajemen Kamar.png"
+              class="w-full h-48 object-cover rounded-xl"
+              alt="Manajemen Kamar"
+            />
+          </div>
+          <div class="px-6 pb-6">
+            <h3 class="text-lg font-bold mb-2 text-gray-100">MANAJEMEN KAMAR</h3>
+            <p class="text-sm mb-4">
+              Mengelola data kamar, harga, dan status ketersediaan dengan mudah.
+            </p>
+            <span class="text-gray-100 text-xl">&#709;</span>
+          </div>
+        </div>
+
+        <div class="bg-green-700 text-gray-100 rounded-2xl shadow-lg">
+          <div class="p-5">
+            <img
+              src="gambar/Manajemen Penghuni.png"
+              class="w-full h-48 object-cover rounded-xl"
+              alt="Data Penghuni"
+            />
+          </div>
+          <div class="px-6 pb-6">
+            <h3 class="text-lg font-bold mb-2 text-gray-100">DATA PENGHUNI</h3>
+            <p class="text-sm mb-4">
+              Mencatat informasi penghuni secara rapi dan terstruktur.
+            </p>
+            <span class="text-gray-100 text-xl">&#709;</span>
+          </div>
+        </div>
+
+        <div class="bg-green-700 text-gray-100 rounded-2xl shadow-lg">
+          <div class="p-5">
+            <img
+              src="gambar/Pembayaran.png"
+              class="w-full h-48 object-cover rounded-xl"
+              alt="Kelola Pembayaran"
+            />
+          </div>
+          <div class="px-6 pb-6">
+            <h3 class="text-lg font-bold mb-2 text-gray-100">KELOLA PEMBAYARAN</h3>
+            <p class="text-sm mb-4">
+              Memantau pembayaran sewa otomatis dengan riwayat transaksi.
+            </p>
+            <span class="text-gray-100 text-xl">&#709;</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="w-full bg-white py-28 px-10 text-center" id="testi">
+      <h2 class="text-4xl font-bold mb-16">Testimoni</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+        <div class="flex flex-col items-center">
+          <img
+            src="gambar/Test 1.jpg"
+            class="w-28 h-28 rounded-lg object-cover mb-6"
+            alt="Nova Aprilia"
+          />
+          <h3 class="text-xl font-semibold">Nova Aprilia</h3>
+          <p class="text-gray-600 mt-2 text-sm max-w-xs">
+            Sejak pakai website ini, pencatatan pembayaran jadi jelas dan rapi.
+            Tidak ada lagi penghuni yang lupa bayar karena semua tercatat
+            otomatis.
+          </p>
+          <div class="flex text-green-600 text-xl mt-4">★★★★★</div>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <img
+            src="gambar/Test 2.jpg"
+            class="w-28 h-28 rounded-lg object-cover mb-6"
+            alt="Dinda Maysari"
+          />
+          <h3 class="text-xl font-semibold">Nova Aprilia</h3>
+          <p class="text-gray-600 mt-2 text-sm max-w-xs">
+            Dulu saya catat kamar dan penghuni pakai buku, sering hilang dan
+            berantakan. Sekarang semuanya bisa dikelola menggunakan website.
+            Jauh lebih praktis.
+          </p>
+          <div class="flex text-green-600 text-xl mt-4">★★★★★</div>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <img
+            src="gambar/Test 3.jpg"
+            class="w-28 h-28 rounded-lg object-cover mb-6"
+            alt="Putri Syarifah "
+          />
+          <h3 class="text-xl font-semibold">Nova Aprilia</h3>
+          <p class="text-gray-600 mt-2 text-sm max-w-xs">
+            Saya punya dua kos di lokasi berbeda. Dengan website ini, saya bisa
+            pantau semua kamar dan penghuninya tanpa harus datang ke lokasi.
+            Sangat efisien!
+          </p>
+          <div class="flex text-green-600 text-xl mt-4">★★★★★</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full bg-gray-100 py-28 px-20" id="kontak">
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16"
+      >
+        <div class="md:w-1/2">
+          <h2 class="text-4xl font-bold leading-snug mb-6">
+            Kelola kos lebih mudah dan rapi hanya dalam satu aplikasi.
+          </h2>
+          <a
+            href="https://wa.me/6281257575947" target="_blank"
+            class="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-full transition"
+          >
+            MULAI SEKARANG
+          </a>
+        </div>
+
+        <div class="md:w-1/2">
+          <img
+            src="gambar/Login.png"
+            alt="Kamar Kost"
+            class="rounded-lg shadow-lg w-full"
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-green-900 py-8">
+      <div class="max-w-6xl mx-auto text-center">
+        <ul class="flex justify-center space-x-6 text-white text-sm mb-4">
+          <li><a href="#hero" class="hover:text-emerald-600">Beranda</a></li>
+          <li><a href="#fitur" class="hover:text-emerald-600">Fitur</a></li>
+          <li><a href="#testi" class="hover:text-emerald-600">Testimoni</a></li>
+          <li><a href="#kontak" class="hover:text-emerald-600">Kontak</a></li>
+        </ul>
+        <p class="text-white text-sm">© 2025 MyKostan. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
